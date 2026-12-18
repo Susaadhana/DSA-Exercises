@@ -30,7 +30,7 @@ void insert(int pos, int value)
         return;
     }
 
-    // Insert at beginning
+    // Insertion at beginning
     if (pos == 0)
     {
         newNode->next = head;
