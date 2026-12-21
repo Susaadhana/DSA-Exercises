@@ -5,6 +5,7 @@
 
 int stack[MAX], top = -1;
 
+//Using Array
 struct Node {
     int data;
     struct Node *next;
@@ -37,6 +38,7 @@ void displayArray() {
     }
 }
 
+//Using Linked List
 void pushList(int x) {
     struct Node *newNode = malloc(sizeof(struct Node));
     newNode->data = x;
