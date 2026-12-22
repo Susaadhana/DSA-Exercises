@@ -14,6 +14,7 @@ struct Node {
 struct Node *lfront = NULL;
 struct Node *lrear = NULL;
 
+//Queue Using Array
 void arrayQueue() {
     int choice, value, i;
 
@@ -82,6 +83,8 @@ void arrayQueue() {
         }
     }
 }
+
+//Queue using Linked list
 
 void linkedQueue() {
     int choice, value;
