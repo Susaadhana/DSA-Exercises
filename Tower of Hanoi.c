@@ -16,17 +16,13 @@ void towerOfHanoi(int n, char source, char auxiliary, char destination)
 int main()
 {
     int n;
-
     printf("Enter number of disks: ");
     scanf("%d", &n);
-
     if (n <= 0)
     {
         printf("Enter a positive number of disks\n");
         return 0;
     }
-
     towerOfHanoi(n, 'A', 'B', 'C');
-
     return 0;
 }
