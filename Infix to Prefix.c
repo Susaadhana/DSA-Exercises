@@ -4,7 +4,6 @@
 
 char stack[100];
 int top = -1;
-
 int precedence(char c)
 {
     if(c == '^') return 3;
@@ -12,7 +11,6 @@ int precedence(char c)
     if(c == '+' || c == '-') return 1;
     return 0;
 }
-
 int main()
 {
     char infix[100], prefix[100], temp[100];
