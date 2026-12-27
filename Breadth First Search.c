@@ -1,8 +1,6 @@
 #include <stdio.h>
-
 int a[20][20], visited[20], q[20];
 int n, front = 0, rear = -1;
-
 void bfs(int v) {
     int i;
     visited[v] = 1;
@@ -20,7 +18,6 @@ void bfs(int v) {
         }
     }
 }
-
 int main() {
     int i, j, start;
 
